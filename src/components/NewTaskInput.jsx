@@ -18,7 +18,7 @@ function NewTaskInput({placeholder, addPriority, setScreen}) {
         <form onSubmit={handleNewTask}>
             <input 
             placeholder={placeholder}
-            className="bg-black w-full border-b  border-gray-500 pb-2 outline-none focus:border-white"
+            className="bg-[#1A1A1A] w-full border-b  border-gray-500 pb-2 outline-none focus:border-white"
             value={input}
             onChange={e => setInput(e.target.value)}
             autoFocus
