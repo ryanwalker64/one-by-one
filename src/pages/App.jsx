@@ -59,7 +59,7 @@ function App() {
   return (
     <div 
     ref={scope}
-    className="absolute inset-0 bg-black text-white px-8 py-24 flex flex-col justify-end"
+    className="absolute inset-0 bg-[#1A1A1A] text-white px-8 py-24 flex flex-col justify-end"
     >
 
       <div className="">
